@@ -1,5 +1,4 @@
-import requests
-import pandas as pd
+import requests, pandas as pd
 from io import StringIO
 
 
